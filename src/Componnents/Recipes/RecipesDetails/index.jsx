@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
-// import Card from "../../../component/Card";
+
 
 const RecipeDetails = () => {
   const { id } = useParams(); 
