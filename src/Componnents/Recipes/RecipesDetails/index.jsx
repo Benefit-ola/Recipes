@@ -44,7 +44,7 @@ const RecipeDetails = () => {
 
   return (
     <div className="bg-red-500   text-white min-h-screen p-6">
-      <h1 className="md:text-5xl text-3xl mb-7 font-bold text-center  ">Recipe Details</h1>
+      <h1 className="md:text-5xl text-3xl mb-8 font-bold text-center  ">Recipe Details</h1>
       <div className="flex-col gap-5 justify-center items-start w-full md:flex md:flex-row">
         <div>
           <img src={recipe.image} alt="" className=" w-full mb-4 rounded-md md:w-[140rem] h-fit " />
