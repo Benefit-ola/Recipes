@@ -1,2 +1,2 @@
-export const recipelist = "/recipe"
+export const recipelist = "/"
 export const recipeDetails = "/recipe/:id"
